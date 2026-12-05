@@ -1,6 +1,6 @@
 project:
   title:       "BioRLE-2 - Lossless ECG Compressor (adaptive Rice)"
-  author:      "Sascab Microsystems"
+  author:      "Julio César Izquierdo Azuara, Bernardo Fuentes Perez (Sascab Microsystems); Harvi Alirio Castillo Cuero, Alejandro López (Baja Semiconductors); Marco Polo Colín García, Lizbeth Anahi Serrano Aguilar, Miguel Adán Jáurez Martínez, Jaqueline Bonilla García, Jossette Calderón Cruz, Fermin Franco, Bruno Ramos Solís, Eliliano, Jose Emiliano Pérez Márquez, Luis Burgos"
   discord:     ""
   description: >
     Lossless ECG compressor: ADS1292R SPI receiver, delta + adaptive Rice coding

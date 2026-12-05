@@ -42,3 +42,20 @@ The chip also carries metal4 artwork: "BAJA SEMICONDUCTORS" and the CNyN emblem.
 
 TI ADS1292R ECG front end (or a microcontroller that emulates its SPI frames),
 and a 3.3 V USB-UART adapter that supports 921,600 bps.
+
+## Team
+
+- Julio César Izquierdo Azuara - [Sascab Microsystems](https://sascabmicro.com/)
+- Bernardo Fuentes Perez - [Sascab Microsystems](https://sascabmicro.com/)
+- Harvi Alirio Castillo Cuero - Baja Semiconductors
+- Alejandro López - Baja Semiconductors
+- Marco Polo Colín García
+- Lizbeth Anahi Serrano Aguilar
+- Miguel Adán Jáurez Martínez
+- Jaqueline Bonilla García
+- Jossette Calderón Cruz
+- Fermin Franco
+- Bruno Ramos Solís
+- Eliliano
+- Jose Emiliano Pérez Márquez
+- Luis Burgos
