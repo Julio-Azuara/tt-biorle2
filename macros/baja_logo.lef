@@ -5,10 +5,10 @@ MACRO baja_logo
   CLASS BLOCK ;
   FOREIGN baja_logo ;
   ORIGIN 0 0 ;
-  SIZE 31.280 BY 10.880 ;
+  SIZE 31.360 BY 11.760 ;
   OBS
-    LAYER met4 ;
-      RECT 0.000 0.000 31.280 10.880 ;
+    LAYER Metal4 ;
+      RECT 0.000 0.000 31.360 11.760 ;
   END
 END baja_logo
 

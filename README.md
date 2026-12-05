@@ -12,5 +12,6 @@ over UART at 921,600 bps. On the MIT-BIH Arrhythmia Database it sends 3.5x to
 - Datasheet text, pinout and test procedure: [docs/info.md](docs/info.md)
 - 3D view of the layout: the GitHub Pages site of this repository, published
   by the `gds` workflow (Tiny Tapeout GDS viewer)
-- Process: SkyWater SKY130, one 1x1 tile (161 x 111.52 um), 25 MHz
-- Silicon art: BAJA SEMICONDUCTORS and CNyN logos in metal 4
+- Process: GlobalFoundries GF180MCU-D (gf180mcu_fd_sc_mcu7t5v0 cells, 3.3 V), one 1x2 tile (346.64 x 325.36 um), 25 MHz
+- The SkyWater SKY130 version is kept in the `sky130` branch and the `sky130-v1` release
+- Silicon art: BAJA SEMICONDUCTORS and CNyN logos in Metal4
