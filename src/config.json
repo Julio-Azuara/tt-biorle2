@@ -1,5 +1,5 @@
 {
-  "//": "BioRLE-2: based on the official ttsky-verilog-template default config",
+  "//": "BioRLE-2: based on the official ttgf-verilog-template default config (GF180MCU-D)",
   "PL_TARGET_DENSITY_PCT": 60,
   "CLOCK_PORT": "clk",
   "CLOCK_PERIOD": 40,
@@ -30,8 +30,8 @@
       "instances": {
         "logo_baja": {
           "location": [
-            24.38,
-            59.84
+            60.48,
+            117.6
           ],
           "orientation": "N"
         }
@@ -47,8 +47,8 @@
       "instances": {
         "logo_cnyn": {
           "location": [
-            108.1,
-            24.48
+            268.8,
+            31.36
           ],
           "orientation": "N"
         }
@@ -65,8 +65,8 @@
     "baja_logo",
     "cnyn_logo"
   ],
-  "FP_MACRO_HORIZONTAL_HALO": 0.92,
-  "FP_MACRO_VERTICAL_HALO": 2.72,
-  "PDN_HORIZONTAL_HALO": 0.92,
-  "PDN_VERTICAL_HALO": 2.72
+  "FP_MACRO_HORIZONTAL_HALO": 1.12,
+  "FP_MACRO_VERTICAL_HALO": 3.92,
+  "PDN_HORIZONTAL_HALO": 1.12,
+  "PDN_VERTICAL_HALO": 3.92
 }
